@@ -140,108 +140,6 @@
     "12h_write": null
   },
   {
-    "": "gpt-6-cyber",
-    "prompt_caching": "$20.00",
-    "model": "$100.00",
-    "input": "$2.00",
-    "output": "$25.00",
-    "cached_input": "$50.00",
-    "30m_write": null,
-    "12h_write": null
-  },
-  {
-    "": "gpt-5.6-sol",
-    "prompt_caching": "$4.00",
-    "model": "$20.00",
-    "input": "$0.40",
-    "output": "$5.00",
-    "cached_input": "$10.00",
-    "30m_write": null,
-    "12h_write": null
-  },
-  {
-    "": "gpt-6-rosalind",
-    "prompt_caching": "$15.00",
-    "model": "$75.00",
-    "input": "$1.50",
-    "output": "$18.75",
-    "cached_input": "$37.50",
-    "30m_write": null,
-    "12h_write": null
-  },
-  {
-    "": "gpt-rosalind-research",
-    "prompt_caching": "$5.00",
-    "model": "$25.00",
-    "input": "$0.50",
-    "output": "-",
-    "cached_input": "-",
-    "30m_write": null,
-    "12h_write": null
-  },
-  {
-    "": "gpt-rosalind-discovery",
-    "prompt_caching": "$5.00",
-    "model": "$25.00",
-    "input": "$0.50",
-    "output": "-",
-    "cached_input": "-",
-    "30m_write": null,
-    "12h_write": null
-  },
-  {
-    "model_configuration": "gpt-6-astra-law",
-    "input": "$10.00",
-    "output": "$50.00",
-    "cached_input": "$1.00"
-  },
-  {
-    "model": "gpt-live-1",
-    "price_per_minute": "$0.05"
-  },
-  {
-    "model": "gpt-realtime-2.1",
-    "modality": "Audio",
-    "input": "$32.00",
-    "output_/_cost": "$64.00",
-    "cached_input": "$0.40"
-  },
-  {
-    "model": "Text",
-    "modality": "$4.00",
-    "input": "$24.00",
-    "output_/_cost": "$0.40",
-    "cached_input": null
-  },
-  {
-    "model": "Image",
-    "modality": "$5.00",
-    "input": "-",
-    "output_/_cost": "$0.50",
-    "cached_input": null
-  },
-  {
-    "model": "gpt-realtime-2.1-mini",
-    "modality": "Audio",
-    "input": "$10.00",
-    "output_/_cost": "$20.00",
-    "cached_input": "$0.30"
-  },
-  {
-    "model": "Text",
-    "modality": "$0.60",
-    "input": "$2.40",
-    "output_/_cost": "$0.06",
-    "cached_input": null
-  },
-  {
-    "model": "Image",
-    "modality": "$0.80",
-    "input": "-",
-    "output_/_cost": "$0.08",
-    "cached_input": null
-  },
-  {
     "model": "gpt-image-2.6-sunburst",
     "modality": "Image",
     "input": "$8.00",
@@ -270,34 +168,6 @@
     "cached_input": null
   },
   {
-    "model": "gpt-image-2.5-sunburst",
-    "modality": "Image",
-    "input": "$8.00",
-    "output": "$30.00",
-    "cached_input": "$2.00"
-  },
-  {
-    "model": "Text",
-    "modality": "$5.00",
-    "input": "-",
-    "output": "$1.25",
-    "cached_input": null
-  },
-  {
-    "model": "gpt-image-2.5-flare",
-    "modality": "Image",
-    "input": "$8.00",
-    "output": "$30.00",
-    "cached_input": "$2.00"
-  },
-  {
-    "model": "Text",
-    "modality": "$5.00",
-    "input": "-",
-    "output": "$1.25",
-    "cached_input": null
-  },
-  {
     "model": "gpt-image-2",
     "modality": "Image",
     "input": "$4.00",
@@ -312,31 +182,49 @@
     "cached_input": null
   },
   {
-    "model": "gpt-image-2.5-sunburst",
-    "modality": "Image",
-    "input": "$4.00",
-    "output": "$15.00",
-    "cached_input": "$1.00"
+    "model": "gpt-live-1",
+    "price_per_minute": "$0.05"
+  },
+  {
+    "model": "gpt-realtime-2.1",
+    "modality": "Audio",
+    "input": "$32.00",
+    "output": "$64.00",
+    "cached_input": "$0.40"
   },
   {
     "model": "Text",
-    "modality": "$2.50",
-    "input": "-",
-    "output": "$0.625",
+    "modality": "$4.00",
+    "input": "$24.00",
+    "output": "$0.40",
     "cached_input": null
   },
   {
-    "model": "gpt-image-2.5-flare",
-    "modality": "Image",
-    "input": "$4.00",
-    "output": "$15.00",
-    "cached_input": "$1.00"
+    "model": "Image",
+    "modality": "$5.00",
+    "input": "-",
+    "output": "$0.50",
+    "cached_input": null
+  },
+  {
+    "model": "gpt-realtime-2.1-mini",
+    "modality": "Audio",
+    "input": "$10.00",
+    "output": "$20.00",
+    "cached_input": "$0.30"
   },
   {
     "model": "Text",
-    "modality": "$2.50",
+    "modality": "$0.60",
+    "input": "$2.40",
+    "output": "$0.06",
+    "cached_input": null
+  },
+  {
+    "model": "Image",
+    "modality": "$0.80",
     "input": "-",
-    "output": "$0.625",
+    "output": "$0.08",
     "cached_input": null
   },
   {
@@ -354,62 +242,73 @@
     "estimated_cost": "$0.017 / minute"
   },
   {
-    "model": "gpt-realtime-whisper",
-    "use_case": "Live transcription",
-    "input": "-",
+    "": "Cyber\nTrusted Access: Daybreak",
+    "prompt_caching": "gpt-6-cyber",
+    "category": "$20.00",
+    "model": "$100.00",
+    "input": "$2.00",
+    "output": "$25.00",
+    "cached_input": "$50.00",
+    "30m_write": null,
+    "12h_write": null
+  },
+  {
+    "": "Life Sciences\nTrusted Access: Rosalind",
+    "prompt_caching": "gpt-6-rosalind",
+    "category": "$15.00",
+    "model": "$75.00",
+    "input": "$1.50",
+    "output": "$18.75",
+    "cached_input": "$37.50",
+    "30m_write": null,
+    "12h_write": null
+  },
+  {
+    "": "Legal",
+    "prompt_caching": "gpt-6-astra-law",
+    "category": "$10.00",
+    "model": "$50.00",
+    "input": "$1.00",
     "output": "-",
-    "estimated_cost": "$0.017 / minute"
+    "cached_input": "-",
+    "30m_write": null,
+    "12h_write": null
   },
   {
-    "model": "gpt-transcribe",
-    "use_case": "Transcription",
-    "input": "-",
+    "": "ChatGPT",
+    "prompt_caching": "chat-latest",
+    "category": "$5.00",
+    "model": "$30.00",
+    "input": "$0.50",
     "output": "-",
-    "estimated_cost": "$0.0045 / minute"
-  },
-  {
-    "model": "gpt-4o-transcribe",
-    "use_case": "Transcription",
-    "input": "$2.50",
-    "output": "$10.00",
-    "estimated_cost": "$0.006 / minute"
-  },
-  {
-    "model": "gpt-4o-mini-transcribe",
-    "use_case": "Transcription",
-    "input": "$1.25",
-    "output": "$5.00",
-    "estimated_cost": "$0.003 / minute"
+    "cached_input": "-",
+    "30m_write": null,
+    "12h_write": null
   },
   {
     "tool": "Web search",
-    "details": "Web search (all models)",
+    "details": "Web search\n(incl. images)",
     "pricing": "$10.00 / 1k calls\n+ Search content tokens billed at model rates."
   },
   {
-    "tool": "Image Web search (all models)",
+    "tool": "Web search preview\n(reasoning models)",
     "details": "$10.00 / 1k calls\n+ Search content tokens billed at model rates.",
     "pricing": null
   },
   {
-    "tool": "Web search preview (reasoning models, including gpt-5, o-series)",
-    "details": "$10.00 / 1k calls\n+ Search content tokens billed at model rates.",
-    "pricing": null
-  },
-  {
-    "tool": "Web search preview (non-reasoning models)",
+    "tool": "Web search preview\n(other models)",
     "details": "$25.00 / 1k calls\n+ Search content tokens are free.",
     "pricing": null
   },
   {
     "tool": "Containers",
     "details": "Hosted Shell and Code Interpreter",
-    "pricing": "1 GB $0.03, 4 GB $0.12, 16 GB $0.48, 64 GB $1.92 per 20-minute session per container."
+    "pricing": "1 GB $0.03, 4 GB $0.12, 16 GB $0.48, 64 GB $1.92\nper 20-minute session per container"
   },
   {
     "tool": "File search",
     "details": "Storage",
-    "pricing": "$0.10 / GB per day (1 GB free)"
+    "pricing": "$0.10 / GB per day\n1 GB free"
   },
   {
     "tool": "Tool call",
@@ -419,28 +318,7 @@
   {
     "tool": "Agent Kit",
     "details": "ChatKit file and image upload storage",
-    "pricing": "$0.10 / GB-day after 1 GB free per account per month"
-  },
-  {
-    "category": "ChatGPT",
-    "model": "chat-latest",
-    "input": "$5.00",
-    "output": "$30.00",
-    "cached_input": "$0.50"
-  },
-  {
-    "category": "Codex",
-    "model": "gpt-5.3-codex",
-    "input": "$1.75",
-    "output": "$14.00",
-    "cached_input": "$0.175"
-  },
-  {
-    "category": "Codex",
-    "model": "gpt-5.3-codex",
-    "input": "$3.50",
-    "output": "$28.00",
-    "cached_input": "$0.35"
+    "pricing": "$0.10 / GB-day\n1 GB free"
   },
   {
     "model": "gpt-4.1-2025-04-14",
