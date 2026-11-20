@@ -304,8 +304,14 @@
     "cached_input": null
   },
   {
+    "model": "gpt-live-1.1",
+    "active_rate": "$0.05 / minute",
+    "standby_rate": "$0.02 / minute"
+  },
+  {
     "model": "gpt-live-1",
-    "price_per_minute": "$0.05"
+    "active_rate": "$0.05 / minute",
+    "standby_rate": "$0.02 / minute"
   },
   {
     "model": "gpt-realtime-2.1",
