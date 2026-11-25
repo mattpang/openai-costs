@@ -414,6 +414,50 @@
     "12h_write": null
   },
   {
+    "": "Healthcare model configurations",
+    "prompt_caching": "gpt-6.2-astra-healthcare",
+    "category": "$8.00",
+    "model": "$40.00",
+    "input": "$0.40",
+    "output": "$10.00",
+    "cached_input": "$20.00",
+    "30m_write": null,
+    "12h_write": null
+  },
+  {
+    "": "gpt-6.2-sol-healthcare",
+    "prompt_caching": "$2.00",
+    "category": "$10.00",
+    "model": "$0.10",
+    "input": "$2.50",
+    "output": "$5.00",
+    "cached_input": null,
+    "30m_write": null,
+    "12h_write": null
+  },
+  {
+    "": "gpt-6-astra-healthcare",
+    "prompt_caching": "$10.00",
+    "category": "$50.00",
+    "model": "$1.00",
+    "input": "-",
+    "output": "-",
+    "cached_input": null,
+    "30m_write": null,
+    "12h_write": null
+  },
+  {
+    "": "gpt-6.1-sol-healthcare",
+    "prompt_caching": "$2.00",
+    "category": "$10.00",
+    "model": "$0.10",
+    "input": "-",
+    "output": "-",
+    "cached_input": null,
+    "30m_write": null,
+    "12h_write": null
+  },
+  {
     "": "ChatGPT",
     "prompt_caching": "chat-latest",
     "category": "$5.00",
@@ -423,6 +467,42 @@
     "cached_input": "-",
     "30m_write": null,
     "12h_write": null
+  },
+  {
+    "": "Healthcare model configurations",
+    "prompt_caching": "gpt-6.2-astra-healthcare",
+    "category": "$16.00",
+    "model": "$80.00",
+    "input": "$0.80",
+    "output": null,
+    "cached_input": null
+  },
+  {
+    "": "gpt-6.2-sol-healthcare",
+    "prompt_caching": "$4.00",
+    "category": "$20.00",
+    "model": "$0.20",
+    "input": null,
+    "output": null,
+    "cached_input": null
+  },
+  {
+    "": "gpt-6-astra-healthcare",
+    "prompt_caching": "$20.00",
+    "category": "$100.00",
+    "model": "$2.00",
+    "input": null,
+    "output": null,
+    "cached_input": null
+  },
+  {
+    "": "gpt-6.1-sol-healthcare",
+    "prompt_caching": "$4.00",
+    "category": "$20.00",
+    "model": "$0.20",
+    "input": null,
+    "output": null,
+    "cached_input": null
   },
   {
     "tool": "Web search",
