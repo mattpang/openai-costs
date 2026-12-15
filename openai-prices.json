@@ -244,28 +244,30 @@
   },
   {
     "model": "gpt-realtime-translate",
-    "details": "Live translation",
-    "input": "-",
-    "output": "-",
+    "use_case": "Live translation",
+    "audio_input": "-",
+    "text_input": "-",
+    "text_output": "-",
     "estimated_cost": "$0.034 / minute"
   },
   {
     "model": "gpt-live-transcribe",
-    "details": "Live transcription",
-    "input": "-",
-    "output": "-",
+    "use_case": "Live transcription",
+    "audio_input": "-",
+    "text_input": "-",
+    "text_output": "-",
     "estimated_cost": "$0.017 / minute"
   },
   {
     "model": "gpt-audio-1.5",
-    "details": "Audio",
+    "modality": "Audio",
     "input": "$32.00",
     "output": "$64.00",
     "estimated_cost": "-"
   },
   {
     "model": "Text",
-    "details": "$2.50",
+    "modality": "$2.50",
     "input": "$10.00",
     "output": "-",
     "estimated_cost": null
