@@ -281,12 +281,23 @@
   },
   {
     "": "Cyber\nTrusted Access: Daybreak",
-    "prompt_caching": "gpt-6-cyber",
-    "category": "Short\n$20.00",
-    "model": "Short\n$100.00",
+    "prompt_caching": "gpt-6.2-cyber",
+    "category": "Short\n$40.00",
+    "model": "Short\n$200.00",
     "input": "Short\n$2.00",
-    "output": "Short\n$25.00",
-    "cached_input": "Short\n$50.00",
+    "output": "Short\n$50.00",
+    "cached_input": "Short\n$100.00",
+    "30m_write": null,
+    "12h_write": null
+  },
+  {
+    "": "gpt-6-cyber",
+    "prompt_caching": "Short\n$20.00",
+    "category": "Short\n$100.00",
+    "model": "Short\n$2.00",
+    "input": "Short\n$25.00",
+    "output": "Short\n$50.00",
+    "cached_input": null,
     "30m_write": null,
     "12h_write": null
   },
@@ -303,7 +314,7 @@
   },
   {
     "": "Legal model configurations",
-    "prompt_caching": "gpt-6.2-astra-law",
+    "prompt_caching": "gpt-6.3-astra-law",
     "category": "Short\n$8.00",
     "model": "Short\n$40.00",
     "input": "Short\n$0.40",
